@@ -53,7 +53,6 @@
   @media (prefers-reduced-motion: reduce){
     html{ scroll-behavior:auto; }
     *{ animation-duration:0.01ms !important; animation-iteration-count:1 !important; transition-duration:0.01ms !important; }
-    .badge-ring{ animation:none; }
   }
 
   a{ color:inherit; overflow-wrap:anywhere; }
@@ -201,12 +200,11 @@
     .badge-ring{ width:208px; height:208px; }
     .hero-text .eyebrow{ font-size:0.66rem; }
     .hero-summary{ font-size:0.94rem; }
-    .hero-meta{ gap:16px 24px; justify-content:center; }
+    .hero-meta{ gap:16px 24px; }
   }
 
     section{ --gutter:32px; padding:76px max(var(--gutter), calc((100% - 1180px) / 2 + var(--gutter))); }
   .section-head{ margin-bottom:40px; max-width:680px; }
-  .section-head .eyebrow{ margin-bottom:10px; }
   .section-head.spaced{ margin-top:36px; }
   .section-head h2{ font-size:clamp(1.5rem,2.6vw,2rem); }
   .divider{ height:1px; background:var(--line); max-width:1180px; margin:0 auto; }
@@ -264,11 +262,11 @@
   }
   .job-org{
     font-family:var(--font-mono); font-size:0.78rem; line-height:1.4rem; letter-spacing:0.04em;
-    color:var(--gold-text); text-transform:uppercase; margin-top:0; margin-bottom:6px; font-weight:600;
+    color:var(--gold-text); text-transform:uppercase; margin-bottom:6px; font-weight:600;
   }
-  .job-loc{ font-size:0.85rem; line-height:1.4rem; color:var(--slate-500); margin-top:0; margin-bottom:20px; }
+  .job-loc{ font-size:0.85rem; line-height:1.4rem; color:var(--slate-500); margin-bottom:20px; }
 
-    .job-highlights{ margin-bottom:16px; }
+  .job-highlights{ margin-bottom:16px; }
   .job-highlights .hl-label{
     font-family:var(--font-mono); font-size:0.65rem;
     letter-spacing:0.1em; text-transform:uppercase; color:var(--gold-text);
@@ -431,7 +429,7 @@
     .section-head{ margin-bottom:16px; }
     .divider{ max-width:100%; }
 
-        .job, .job-card, .cred-card, .stamp-block, .hero-inner{
+        .job, .job-card, .cred-card, .stamp-block, .hero-inner, .section-head{
       break-inside:avoid;
       page-break-inside:avoid;
     }
@@ -441,23 +439,23 @@
     }
     .job-list li{ break-inside:avoid; }
 
-    .job-card{ padding:14px 16px; border:1px solid var(--line); box-shadow:none; }
+    .job-card{ padding:14px 16px; }
     .job{ padding-bottom:20px; }
     .job-list{ gap:5px; }
     .job-list li{ font-size:0.82rem; line-height:1.5; }
-    .job-role-row{ font-size:1rem; }
     .job-level{ font-size:0.8rem; }
     .job-org{ font-size:0.72rem; }
     .job-loc{ font-size:0.76rem; margin-bottom:16px; }
 
     .credentials{ padding:9mm 0; }
     .cred-grid{ gap:10px; grid-template-columns:repeat(2, 1fr) !important; }
-    .cred-card{ padding:14px 16px; border:1px solid var(--line); border-radius:4px; }
+    .cred-card{ padding:14px 16px; border-radius:4px; }
     .cred-card h3{ font-size:0.68rem; margin-bottom:10px; }
     .cred-card li{ font-size:0.72rem; }
 
     .lower-grid{ gap:16px 20px; grid-template-columns:1fr 1fr; }
     .stamp-block{ padding:14px 16px; }
+    .stamp-block p, .stamp-block li{ text-align:left; }
   }
 </style>
 <script type="application/ld+json">
@@ -466,7 +464,7 @@
   "@type": "Person",
   "name": "Lino C. Ongngog",
   "jobTitle": "Licensed Geodetic Engineer, Professional Land Surveyor, GIS Specialist",
-  "email": "linouvelle27@gmail.com",
+  "email": "linouvelle.ph@gmail.com",
   "telephone": "+639660567000",
   "address": {
     "@type": "PostalAddress",
@@ -525,7 +523,7 @@
         </div>
         <div class="hero-meta-item">
           <span class="k">Email</span>
-          <span class="v"><a href="mailto:linouvelle27@gmail.com">linouvelle27@gmail.com</a></span>
+          <span class="v"><a href="mailto:linouvelle.ph@gmail.com">linouvelle.ph@gmail.com</a></span>
         </div>
         <div class="hero-meta-item">
           <span class="k">Address</span>
@@ -791,7 +789,7 @@
     <h2>Let's work together</h2>
     <p>Open to senior surveying and GIS Specialist or analyst roles. Available for remote work, as well as local or international relocation.</p>
     <div class="contact-links">
-      <a class="contact-link primary" href="mailto:linouvelle27@gmail.com">✉ linouvelle27@gmail.com</a>
+      <a class="contact-link primary" href="mailto:linouvelle.ph@gmail.com">✉ linouvelle.ph@gmail.com</a>
       <a class="contact-link" href="tel:+639660567000">☎ +63 966 056 7000</a>
       <a class="contact-link" href="https://www.linkedin.com/in/lino-ongngog-86a6b9443" target="_blank" rel="noopener">LinkedIn</a>
       <a class="contact-link" href="https://github.com/linouvelle" target="_blank" rel="noopener">GitHub</a>
