@@ -28,7 +28,7 @@
     --paper-cool:#E7EBF1;
     --gold:#C9A227;
     --gold-bright:#E4C158;
-    --gold-text:#8A6D0B;
+    --gold-text:#7A5F08;
     --line:#D9D2C0;
     --white:#FFFFFF;
 
@@ -84,7 +84,7 @@
     -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px);
     border-bottom:1px solid rgba(201,162,39,0.25);
   }
-  #main, #credentials, #skills, #certifications, #experience, #education, #contact{
+  #main, #skills, #certifications, #experience, #education, #contact{
     scroll-margin-top:76px;
   }
   .topbar-inner{
@@ -114,8 +114,8 @@
   @media (max-width:480px){
     .topbar-inner{ padding:12px 18px; }
     .topbar-tagline{ font-size:0.76rem; }
-    .topbar-cta{ font-size:0.68rem; padding:7px 12px; }
-    #main, #credentials, #skills, #certifications, #experience, #education, #contact{ scroll-margin-top:60px; }
+    .topbar-cta{ font-size:0.68rem; padding:11px 12px; }
+    #main, #skills, #certifications, #experience, #education, #contact{ scroll-margin-top:60px; }
   }
 
   .hero{
@@ -203,21 +203,21 @@
     .hero-meta{ gap:16px 24px; }
   }
 
-    section{ --gutter:32px; padding:76px max(var(--gutter), calc((100% - 1180px) / 2 + var(--gutter))); }
+  section{ --gutter:32px; padding:76px max(var(--gutter), calc((100% - 1180px) / 2 + var(--gutter))); }
   .section-head{ margin-bottom:40px; max-width:680px; }
   .section-head.spaced{ margin-top:36px; }
   .section-head h2{ font-size:clamp(1.5rem,2.6vw,2rem); }
   .divider{ height:1px; background:var(--line); max-width:1180px; margin:0 auto; }
 
   @media (max-width:760px){
-    section{ --gutter:20px; padding-top:52px; padding-bottom:52px; }
+  section{ --gutter:20px; padding-top:52px; padding-bottom:52px; }
     .section-head{ margin-bottom:30px; }
   }
   @media (max-width:480px){
-    section{ --gutter:16px; padding-top:44px; padding-bottom:44px; }
+  section{ --gutter:16px; padding-top:44px; padding-bottom:44px; }
   }
 
-    .timeline{ position:relative; }
+  .timeline{ position:relative; }
   .timeline::before{
     content:""; position:absolute; left:119px; top:8px; bottom:8px; width:1px;
     background:var(--line);
@@ -291,11 +291,8 @@
   @media (max-width:480px){
     .hl-tag{ font-size:0.72rem; padding:4px 11px; }
   }
-  @media print{
-    .hl-tag{ font-size:0.68rem; padding:3px 9px; }
-  }
 
-    .credentials{ background:var(--paper-cool); }
+  .credentials{ background:var(--paper-cool); }
   .cred-grid{
     display:grid; grid-template-columns:repeat(2, 1fr); gap:16px;
   }
@@ -327,11 +324,10 @@
     font-family:var(--font-mono); font-size:0.7rem; letter-spacing:0.04em;
     text-transform:uppercase; font-weight:600; color:var(--gold-text);
     background:rgba(201,162,39,0.12); border:1px solid rgba(201,162,39,0.4);
-    text-decoration:none; padding:5px 11px; border-radius:2px;
+    text-decoration:none; padding:9px 14px; border-radius:2px;
     transition:background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
   }
   .cred-verify:hover{ background:var(--gold); color:var(--navy-900); border-color:var(--gold); }
-  @media print{ .cred-verify{ display:none; } }
 
   .lower-grid{
     display:grid; grid-template-columns:1fr 1fr; gap:28px 60px;
@@ -353,7 +349,7 @@
     text-align:justify; text-justify:inter-word;
   }
   .stamp-block ul{ list-style:none; display:flex; flex-direction:column; gap:8px; }
-  .stamp-block li{ padding-left:16px; position:relative; }
+  .stamp-block li{ padding-left:24px; position:relative; }
   .stamp-block li::before{ content:"—"; position:absolute; left:0; color:var(--gold); }
   .stamp-block .edu-list li{ line-height:1.35; }
   .stamp-block .edu-meta{
@@ -413,7 +409,7 @@
       print-color-adjust:exact !important;
     }
 
-    .topbar, .contact-band, footer{ display:none !important; }
+    .topbar, .contact-band, footer, .cred-verify{ display:none !important; }
 
     a{ text-decoration:none !important; color:inherit !important; }
 
@@ -429,7 +425,7 @@
     .section-head{ margin-bottom:16px; }
     .divider{ max-width:100%; }
 
-        .job, .job-card, .cred-card, .stamp-block, .hero-inner, .section-head{
+    .job, .job-card, .cred-card, .stamp-block, .hero-inner, .section-head{
       break-inside:avoid;
       page-break-inside:avoid;
     }
@@ -443,11 +439,11 @@
     .job{ padding-bottom:20px; }
     .job-list{ gap:5px; }
     .job-list li{ font-size:0.82rem; line-height:1.5; }
+    .hl-tag{ font-size:0.68rem; padding:3px 9px; }
     .job-level{ font-size:0.8rem; }
     .job-org{ font-size:0.72rem; }
     .job-loc{ font-size:0.76rem; margin-bottom:16px; }
 
-    .credentials{ padding:9mm 0; }
     .cred-grid{ gap:10px; grid-template-columns:repeat(2, 1fr) !important; }
     .cred-card{ padding:14px 16px; border-radius:4px; }
     .cred-card h3{ font-size:0.68rem; margin-bottom:10px; }
@@ -473,7 +469,7 @@
   },
   "sameAs": [
     "https://github.com/linouvelle",
-    "https://www.linkedin.com/in/lino-ongngog-86a6b9443"
+    "https://www.linkedin.com/in/linouvelle/"
   ]
 }
 </script>
@@ -531,7 +527,7 @@
         </div>
         <div class="hero-meta-item">
           <span class="k">LinkedIn</span>
-          <span class="v"><a href="https://www.linkedin.com/in/lino-ongngog-86a6b9443" target="_blank" rel="noopener">linkedin.com/in/lino-ongngog</a></span>
+          <span class="v"><a href="https://www.linkedin.com/in/linouvelle/" target="_blank" rel="noopener">linkedin.com/in/linouvelle</a></span>
         </div>
       </div>
     </div>
@@ -557,7 +553,7 @@
     <div class="cred-card">
       <h3>GIS &amp; Spatial Data Management</h3>
       <ul>
-        <li>Production of orthomosaics, DEMs, contours, and GIS‑ready datasets</li>
+        <li>Production of orthomosaics, DEMs, contours, and GIS-ready datasets</li>
         <li>Management of Spatial Data, Records, and Geodatabases</li>
         <li>Development of GIS automation workflows using ArcGIS ModelBuilder and QGIS Graphical Modeler</li>
       </ul>
@@ -653,14 +649,14 @@
         <div class="job-role-row"><span class="job-title">Geodetic Engineer</span><span class="job-level">(Senior Supervisory Role – Dev't &amp; Planning Center)</span></div>
         <div class="job-org">BB International Leisure &amp; Resort Development Corp.</div>
         <div class="job-loc">Clark, Pampanga, PH</div>
-        <div class="job-highlights"><span class="hl-label">Project Highlights</span><div class="hl-tags"><span class="hl-tag">Midori Highlands Eco‑Township (101 ha) – Clark, Pampanga</span><span class="hl-tag">MIREJ Hotel (3,521 sqm, 9-storeys) – Clark, Pampanga</span><span class="hl-tag">Sunmoon Pavilion (1,476 sqm, single storey) – Clark, Pampanga</span><span class="hl-tag">Midori Clark Rooftop Solar Power (6,172 sqm) – Clark, Pampanga</span></div></div>
+        <div class="job-highlights"><span class="hl-label">Project Highlights</span><div class="hl-tags"><span class="hl-tag">Midori Highlands Eco-Township (101 ha) – Clark, Pampanga</span><span class="hl-tag">MIREJ Hotel (3,521 sqm, 9-storeys) – Clark, Pampanga</span><span class="hl-tag">Sunmoon Pavilion (1,476 sqm, single storey) – Clark, Pampanga</span><span class="hl-tag">Midori Clark Rooftop Solar Power (6,172 sqm) – Clark, Pampanga</span></div></div>
         <ul class="job-list">
-          <li>Led survey operations—including relocation, verification, topographic, as‑built, and construction surveys—for land development projects such as Midori Highlands Eco‑Township, vertical construction projects including MIREJ Hotel and Sunmoon Pavilion, and renewable energy projects such as Midori Clark Rooftop Solar Power, ensuring strict compliance with design standards and delivering accurate datasets that reduced rework and supported timely project completion.</li>
-          <li>Supervised UAV photogrammetric surveys for land development monitoring and prospective solar project sites, generating orthomosaics, DEMs, contours, and GIS‑ready datasets that enhanced spatial analysis and guided planning.</li>
-          <li>Initiated GIS adoption by securing management approval, establishing workflows with industry‑standard GIS and spatial database tools, and maintaining geospatial datasets as GIS custodian.</li>
+          <li>Led survey operations—including relocation, verification, topographic, as-built, and construction surveys—for land development projects such as Midori Highlands Eco-Township, vertical construction projects including MIREJ Hotel and Sunmoon Pavilion, and renewable energy projects such as Midori Clark Rooftop Solar Power, ensuring strict compliance with design standards and delivering accurate datasets that reduced rework and supported timely project completion.</li>
+          <li>Supervised UAV photogrammetric surveys for land development monitoring and prospective solar project sites, generating orthomosaics, DEMs, contours, and GIS-ready datasets that enhanced spatial analysis and guided planning.</li>
+          <li>Initiated GIS adoption by securing management approval, establishing workflows with industry-standard GIS and spatial database tools, and maintaining geospatial datasets as GIS custodian.</li>
           <li>Resolved boundary dispute between BB International Leisure &amp; Development Corporation and nearby Aeta communities by negotiating with Clark Development Corporation (CDC) as implementing authority and Aeta leaders, safeguarding company land assets and strengthening stakeholder relations.</li>
-          <li>Presented survey outputs and technical documentation to executives, supporting informed decision‑making and providing technical support to planning, design, and construction teams, thereby enhancing stakeholder coordination within the company.</li>
-          <li>Mentored junior surveyors and technical staff, developing capabilities and improving proficiency. </li>
+          <li>Presented survey outputs and technical documentation to executives, supporting informed decision-making and providing technical support to planning, design, and construction teams, thereby enhancing stakeholder coordination within the company.</li>
+          <li>Mentored junior surveyors and technical staff, developing capabilities and improving proficiency.</li>
         </ul>
       </div>
     </div>
@@ -674,7 +670,7 @@
         <div class="job-highlights"><span class="hl-label">Project Highlights</span><div class="hl-tags"><span class="hl-tag">New Clark International Airport — Terminal 2 – Clark, Pampanga</span></div></div>
         <ul class="job-list">
           <li>Conducted detailed topographic and stakeout surveys for Clark International Airport Terminal 2 using RTK GNSS, ensuring precise ground control and elevation data.</li>
-          <li>Executed UAV photogrammetric and terrestrial scanning surveys for construction progress monitoring, volume computation, and as‑built documentation, ensuring accuracy in construction records.</li>
+          <li>Executed UAV photogrammetric and terrestrial scanning surveys for construction progress monitoring, volume computation, and as-built documentation, ensuring accuracy in construction records.</li>
           <li>Processed RINEX data and aerial imagery into topographic plans, orthomosaics, and DEMs using online AUSPOS, DJI Terra &amp; QGIS, streamlining documentation and ensuring reliable elevation verification.</li>
         </ul>
       </div>
@@ -683,14 +679,14 @@
     <div class="job">
       <div class="job-years">2015–2018</div>
       <div class="job-card">
-        <div class="job-role-row"><span class="job-title">Geodetic Engineer</span><span class="job-level">(In‑house Supervisory Role – Engineering Department)</span></div>
+        <div class="job-role-row"><span class="job-title">Geodetic Engineer</span><span class="job-level">(In-house Supervisory Role – Engineering Department)</span></div>
         <div class="job-org">Homemark, Inc.</div>
         <div class="job-loc">Quezon City, Metro Manila, PH</div>
         <div class="job-highlights"><span class="hl-label">Project Highlights</span><div class="hl-tags"><span class="hl-tag">Casa Amaya South (7.28 ha) – Tanza, Cavite</span><span class="hl-tag">Greengate 3 Extension (4.76 ha) – Imus, Cavite</span><span class="hl-tag">Gentree Villas (14.83 ha) – General Trias, Cavite</span><span class="hl-tag">Northgate 1 (2.23 ha) – Tanza, Cavite</span><span class="hl-tag">Nueva Estancia (3.03 ha) – General Trias, Cavite</span></div></div>
         <ul class="job-list">
           <li>Executed relocation, topographic, resurvey, and subdivision surveys for residential housing developments, delivering datasets that supported land development design and planning.</li>
-          <li>Prepared, signed, and sealed subdivision plans in Cavite using professional license, securing LMS‑DENR Region 4A approval for regulatory compliance.</li>
-          <li>Prepared zoning maps and certified location plans for LGU and HLURB permit applications, facilitating regulatory approvals using industry‑standard CAD software.</li>
+          <li>Prepared, signed, and sealed subdivision plans in Cavite using professional license, securing LMS-DENR Region 4A approval for regulatory compliance.</li>
+          <li>Prepared zoning maps and certified location plans for LGU and HLURB permit applications, facilitating regulatory approvals using industry-standard CAD software.</li>
           <li>Processed survey data into detailed topographic plans and established control points for subdivision layouts, drainage, and utilities, ensuring engineering accuracy.</li>
           <li>Supervised stakeout activities, resolved boundary disputes, and mentored junior surveyors, safeguarding project timelines and strengthening team capability.</li>
         </ul>
@@ -700,12 +696,12 @@
     <div class="job">
       <div class="job-years">2014–2015</div>
       <div class="job-card">
-        <div class="job-role-row"><span class="job-title">Geodetic Engineer</span><span class="job-level">(Project‑Based – Cadastral &amp; Construction Surveys)</span></div>
+        <div class="job-role-row"><span class="job-title">Geodetic Engineer</span><span class="job-level">(Project-Based – Cadastral &amp; Construction Surveys)</span></div>
         <div class="job-org">EGB &amp; Associates Corp.</div>
         <div class="job-loc">Taguig City, Metro Manila, PH</div>
         <div class="job-highlights"><span class="hl-label">Project Highlights</span><div class="hl-tags"><span class="hl-tag">Cadastral Survey – Category B (5,749 ha) – Dumaguete City, Negros Oriental</span><span class="hl-tag">Jalaur River Multipurpose Dam (approx. 500 ha) – Calinog, Iloilo</span></div></div>
         <ul class="job-list">
-          <li>Conducted cadastral survey operations in Dumaguete City, establishing boundary monuments, performing static GNSS observations, and processing data for LMS‑DENR approval.</li>
+          <li>Conducted cadastral survey operations in Dumaguete City, establishing boundary monuments, performing static GNSS observations, and processing data for LMS-DENR approval.</li>
           <li>Executed topographic surveys for the Jalaur River Multipurpose Dam project in Calinog, Iloilo, delivering datasets that supported feasibility studies, engineering planning, and design.</li>
           <li>Performed construction surveys and prepared CAAP height clearance documentation for cell site tower projects, ensuring precise positioning and compliance with aviation standards.</li>
         </ul>
@@ -715,12 +711,12 @@
     <div class="job">
       <div class="job-years">2012–2014</div>
       <div class="job-card">
-        <div class="job-role-row"><span class="job-title">Project Surveyor</span><span class="job-level">(Project‑Based – Construction Surveys)</span></div>
+        <div class="job-role-row"><span class="job-title">Project Surveyor</span><span class="job-level">(Project-Based – Construction Surveys)</span></div>
         <div class="job-org">AIP Construction</div>
         <div class="job-loc">Baguio City, Benguet, PH</div>
         <div class="job-highlights"><span class="hl-label">Project Highlights</span><div class="hl-tags"><span class="hl-tag">Aluling–Cervantes Bridge Construction (180 m span) – Cervantes, Ilocos Sur</span></div></div>
         <ul class="job-list">
-          <li>Executed construction surveys for the Aluling Bridge government infrastructure project, including verification, topographic surveys, staking, and as‑built documentation.</li>
+          <li>Executed construction surveys for the Aluling Bridge government infrastructure project, including verification, topographic surveys, staking, and as-built documentation.</li>
           <li>Established survey control network using Sokkia Total Station and conventional methods, ensuring accuracy and consistency across bridge and road construction phases.</li>
           <li>Provided survey data and staking support for road widening and concreting works, guiding construction activities and ensuring quality project delivery.</li>
           <li>Collaborated with engineers to resolve technical issues, maintaining compliance with design specifications and minimizing costly rework.</li>
@@ -731,13 +727,13 @@
     <div class="job">
       <div class="job-years">2011</div>
       <div class="job-card">
-        <div class="job-role-row"><span class="job-title">Land Surveyor</span><span class="job-level">(Entry‑Level Role – Cadastral Surveys)</span></div>
-        <div class="job-org">Tri‑Axis Surveying Services</div>
+        <div class="job-role-row"><span class="job-title">Land Surveyor</span><span class="job-level">(Entry-Level Role – Cadastral Surveys)</span></div>
+        <div class="job-org">Tri-Axis Surveying Services</div>
         <div class="job-loc">Baguio City, Benguet, PH</div>
         <div class="job-highlights"><span class="hl-label">Project Highlights</span><div class="hl-tags"><span class="hl-tag">Cadastral Survey – Category A (138 ha) – Baguio City, Benguet</span></div></div>
         <ul class="job-list">
           <li>Served as Instrument Man on cadastral surveys, ensuring compliance with DENR technical standards.</li>
-          <li>Assisted the Chief Surveyor in processing survey data and preparing cadastral maps for LMS‑DENR submission and approval.</li>
+          <li>Assisted the Chief Surveyor in processing survey data and preparing cadastral maps for LMS-DENR submission and approval.</li>
           <li>Drafted individual lot plans for claimants, facilitating land titling processes and accurate documentation.</li>
         </ul>
       </div>
@@ -791,7 +787,7 @@
     <div class="contact-links">
       <a class="contact-link primary" href="mailto:linouvelle.ph@gmail.com">✉ linouvelle.ph@gmail.com</a>
       <a class="contact-link" href="tel:+639660567000">☎ +63 966 056 7000</a>
-      <a class="contact-link" href="https://www.linkedin.com/in/lino-ongngog-86a6b9443" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="contact-link" href="https://www.linkedin.com/in/linouvelle/" target="_blank" rel="noopener">LinkedIn</a>
       <a class="contact-link" href="https://github.com/linouvelle" target="_blank" rel="noopener">GitHub</a>
     </div>
   </div>
